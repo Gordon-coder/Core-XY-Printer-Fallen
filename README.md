@@ -28,7 +28,7 @@ This is my Core XY 3D printer made for Hackclub's Fallen 2026
     </tr>
     <tr>
         <td>BOM</td>
-        <td>Not Started</td>
+        <td>Ongoing</td>
     </tr>
     <tr>
         <td>Github Repo (This)</td>
