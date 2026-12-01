@@ -5,7 +5,7 @@
 This is my Core XY 3D printer made for Hackclub's Fallen 2026
 
 # Project Status
-<table>
+<table>Incomplete
     <tr>
         <th>Item</th>
         <th>Status</th>
@@ -35,3 +35,11 @@ This is my Core XY 3D printer made for Hackclub's Fallen 2026
         <td>Ongoing</td>
     </tr>
 </table>
+
+# Printer Specs
+
+This printer has a total dimension of about 340mm\*340mm\*340mm and a build volume of about 200mm\*200mm\*200mm. I will be using the RepRap Arduino Mega Pololu Shield 1.4 along with the Arduino Mega for the microcontroller. A custom PCB is planned for will not be in the project demo in shenzhen due to time constraints.
+
+The printer uses 3 NEMA 17 Stepper motors along with the DRV8825 Stepper driver for its axis. I use my own Bambu labs X1C as reference to design the printer, and thus the printbed is controlled by three lead screws connected with a timing belt. The X and Y axis are different from conventional designs as I have opted to control them seperatly, one stepper for each axis.
+
+The printer uses the B3D V6 Hotend fed via a bowden drive with another stepper.
