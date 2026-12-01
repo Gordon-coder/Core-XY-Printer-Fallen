@@ -12,26 +12,26 @@ This is my Core XY 3D printer made for Hackclub's Fallen 2026
     </tr>
     <tr>
         <td>CAD Model</td>
-        <td>Incomplete</td>
+        <td>Ongoing</td>
     </tr>
     <tr>
         <td>Physical Model</td>
-        <td>Incomplete</td>
+        <td>Ongoing</td>
     </tr>
     <tr>
         <td>Electronics (Wiring)</td>
-        <td>Incomplete</td>
+        <td>Waiting on Shipping</td>
     </tr>
     <tr>
         <td>Code</td>
-        <td>Incomplete</td>
+        <td>Not Started</td>
     </tr>
     <tr>
         <td>BOM</td>
-        <td>Incomplete</td>
+        <td>Not Started</td>
     </tr>
     <tr>
         <td>Github Repo (This)</td>
-        <td>Incomplete</td>
+        <td>Ongoing</td>
     </tr>
 </table>
